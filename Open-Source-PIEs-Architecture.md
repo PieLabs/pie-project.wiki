@@ -1,4 +1,3 @@
-# PIE Framework: ‘Open Source PIEs’ Architecture
 
 This document discusses architecture recommendations for the suite of Open Source PIEs that would be made available within for use with the PIE Framework. The PIE framework itself has a very limited API and specification for creating PIEs and does not require that any individual one follow this architecture. This architecture is more about consistency of implementation and code re-use among a suite of PIE question types and tools that will be made available for general use.
 
